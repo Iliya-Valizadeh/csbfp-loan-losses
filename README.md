@@ -4,6 +4,8 @@ Which Canadian small business loans cost the government the most when they go ba
 
 Interactive page: https://iliya-valizadeh.github.io/csbfp-loan-losses/
 
+Tableau Public dashboard: https://public.tableau.com/app/profile/iliya.valizadeh/viz/CanadaSmallBusinessLoanClaims/Dashboard1
+
 The Canada Small Business Financing Program helps small businesses get loans from banks. If a loan defaults, the government pays the lender a claim. I used the program's public tables to see where claims cluster.
 
 ## What I found
