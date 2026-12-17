@@ -1,0 +1,4 @@
+category,loans_n,claims_n,loans_m,claims_m,cents_per_dollar
+Less than 1 year,118576.0,21793.0,19273.4,1422.9,7.4
+1 to 3 years,30057.0,3699.0,3812.5,205.5,5.4
+More than 3 years,65525.0,3941.0,7437.5,198.2,2.7

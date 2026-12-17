@@ -1,0 +1,21 @@
+{
+  "loans_total_millions_by_table": {
+    "province": 30523.4,
+    "industry": 30523.2,
+    "size": 30523.5,
+    "age": 30523.4
+  },
+  "claims_total_millions_by_table": {
+    "province": 1826.6,
+    "industry": 1826.6,
+    "size": 1826.6,
+    "age": 1826.6
+  },
+  "loans_made": 214158,
+  "claims_paid": 29433,
+  "overall_cents_per_dollar": 6.0,
+  "years_covered": [
+    "1999-00",
+    "2025-26"
+  ]
+}
